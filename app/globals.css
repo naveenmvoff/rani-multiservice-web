@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gold: #10b981;
+    --navy: #064e3b;
+    --cream: #ffffff;
+    --cream-dark: #f9f9f9;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply text-gray-800 font-sans antialiased;
+  background-color: #ffffff;
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f9f9f9; }
+::-webkit-scrollbar-thumb { background: #064e3b; border-radius: 3px; }
+
+/* Text selection */
+::selection { background: #10b981; color: #064e3b; }
+
+/* Smooth focus rings */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+}
+
+/* ── Focus-visible gold ring ──────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 3px;
+  transition: outline-offset 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Input underline grow from center on focus ───────────────────────────── */
+.input-underline {
+  position: relative;
+}
+.input-underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  right: 50%;
+  height: 1px;
+  background: #10b981;
+  transition: left 220ms cubic-bezier(0.22,1,0.36,1), right 220ms cubic-bezier(0.22,1,0.36,1);
+}
+.input-underline:focus-within::after {
+  left: 0;
+  right: 0;
+}
+
+/* ── Label lift on focus-within ──────────────────────────────────────────── */
+.form-field:focus-within label {
+  transform: translateY(-1px);
+  letter-spacing: 0.22em;
+  color: #10b981;
+  transition: transform 200ms ease, letter-spacing 200ms ease, color 200ms ease;
+}
+.form-field label {
+  transition: transform 200ms ease, letter-spacing 200ms ease, color 200ms ease;
+}
+
+/* ── Submit button shimmer on click ──────────────────────────────────────── */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.35) 50%, transparent 100%);
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 80ms;
+}
+.btn-shimmer:active::after {
+  opacity: 1;
+  animation: shimmer 0.6s linear;
+}
+
+/* ── Reduced-motion: collapse all non-opacity transforms ─────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Animated top-bar expand (card hover) ────────────────────────────────── */
+.card-top-bar {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.22,1,0.36,1);
+}
+.group:hover .card-top-bar {
+  transform: scaleX(1);
+}
+
+/* ── WhatsApp underline grow from left ───────────────────────────────────── */
+.wa-link {
+  position: relative;
+}
+.wa-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #10b981;
+  transition: width 220ms cubic-bezier(0.22,1,0.36,1);
+}
+.wa-link:hover::after {
+  width: 100%;
+}
+
+/* ── Gold glow pulse behind CountUp numbers (1.2s then stops) ────────────── */
+.countup-glow {
+  animation: glow-soft 1.2s ease-out 1 forwards;
+}
+
+/* ── will-change hints for hover-heavy elements ───────────────────────────── */
+.will-hover {
+  will-change: transform, box-shadow;
+}
