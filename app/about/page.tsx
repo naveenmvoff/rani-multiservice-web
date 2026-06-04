@@ -58,11 +58,11 @@ function FlipCard({ svc, i, shouldReduce }: { svc: typeof SERVICES[0]; i: number
       <div className="relative w-full min-h-[260px] rounded-xl transition-transform duration-500 [transform-style:preserve-3d] md:group-hover:[transform:rotateY(-180deg)]">
         {/* Front */}
         <div className="absolute inset-0 rounded-xl border border-gray-200 p-3 md:p-4 bg-white shadow-sm overflow-hidden [backface-visibility:hidden]">
-          <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-gold via-emerald-400 to-gold rounded-t-xl" />
+          <div className="absolute top-0 left-0 right-0 h-0.5 rounded-t-xl" />
           <div className="flex flex-col h-full">
-            <div className="relative h-36 md:h-48 rounded-lg overflow-hidden mb-3">
+            <div className="relative  h-24 md:h-32 rounded-lg overflow-hidden mb-3">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={svc.image} alt={svc.title} className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" />
+              <img src={svc.image} alt={svc.title} className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
             </div>
             <p className="font-semibold text-sm md:text-base leading-snug text-gray-800 group-hover:text-navy transition-colors text-center">{svc.title}</p>
             <p className="text-xs text-gray-500 leading-relaxed text-center mt-2">{svc.subtitle}</p>
@@ -75,14 +75,6 @@ function FlipCard({ svc, i, shouldReduce }: { svc: typeof SERVICES[0]; i: number
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />
           <div className="absolute bottom-3 left-3 right-3">
             <p className="text-white text-xs md:text-sm font-bold leading-snug mb-1">{svc.title}</p>
-            <ul className="space-y-0.5">
-              {svc.list.slice(0, 4).map((pt, j) => (
-                <li key={j} className="flex items-center gap-1.5 text-white/90 text-[10px]">
-                  <div className="w-1 h-1 rounded-full bg-gold shrink-0" />{pt}
-                </li>
-              ))}
-              {svc.list.length > 4 && <li className="text-gold text-[10px] font-semibold">+{svc.list.length - 4} more</li>}
-            </ul>
           </div>
         </div>
       </div>
