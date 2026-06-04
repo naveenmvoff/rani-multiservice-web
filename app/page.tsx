@@ -47,7 +47,7 @@ export default function Home() {
                 </span>
 
                 <h1 className="text-white text-3xl sm:text-4xl md:text-6xl font-bold leading-tight">
-                  Study Abroad
+                  Global Learning Programs
                 </h1>
 
                 <p className="text-white/80 mt-4 text-sm md:text-lg leading-relaxed">
@@ -99,7 +99,7 @@ export default function Home() {
                 </span>
 
                 <h1 className="text-white text-3xl sm:text-4xl md:text-6xl font-bold leading-tight">
-                  Work Abroad
+                  Global Career Opportunities
                 </h1>
 
                 <p className="text-white/80 mt-4 text-sm md:text-lg leading-relaxed">
