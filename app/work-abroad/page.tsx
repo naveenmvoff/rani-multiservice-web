@@ -661,7 +661,7 @@ function WorkAbroadInner() {
             <h2 className="font-[family:var(--font-playfair)] text-2xl md:text-4xl mb-6 font-bold text-gray-900 text-center">Bridging Global Talent</h2>
             <div className="w-16 h-1 bg-gold mb-8 mx-auto"></div>
             <p className="text-lg text-gray-600 leading-relaxed text-center max-w-3xl mx-auto">
-              At Rani Multi Services, we specialize in connecting skilled professionals with rewarding international career opportunities. With over 10 years of experience in the overseas manpower and recruitment industry, we have successfully placed thousands of candidates across multiple countries and industries.
+              At Rani Multi Service, we specialize in connecting skilled professionals with rewarding international career opportunities. With over 10 years of experience in the overseas manpower and recruitment industry, we have successfully placed thousands of candidates across multiple countries and industries.
             </p>
           </Reveal>
         </div>

@@ -149,7 +149,7 @@ export default function VisaConsultancy() {
         </div>
         <div className="relative z-10 max-w-4xl mx-auto">
           <Reveal>
-            <p className="text-gold text-xs font-bold uppercase tracking-[0.3em] mb-4">Rani Multi Services</p>
+            <p className="text-gold text-xs font-bold uppercase tracking-[0.3em] mb-4">Rani Multi Service</p>
             <h1 className="font-[family:var(--font-playfair)] text-3xl md:text-6xl font-bold mb-6 leading-tight">
               Easy Visas. Smooth Journeys.
             </h1>
@@ -177,7 +177,7 @@ export default function VisaConsultancy() {
             </h2>
             <div className="w-16 h-1 bg-gold mb-8 mx-auto" />
             <p className="text-gray-600 text-base md:text-lg leading-relaxed text-center">
-              At Rani Multi Services, our professional visa consultancy services are designed to make your journey smooth, simple, and stress-free. Whether you are applying for a tourist, student, work, or business visa, our experienced consultants provide complete guidance at every step of the process.
+              At Rani Multi Service, our professional visa consultancy services are designed to make your journey smooth, simple, and stress-free. Whether you are applying for a tourist, student, work, or business visa, our experienced consultants provide complete guidance at every step of the process.
             </p>
             <p className="text-gray-600 text-base md:text-lg leading-relaxed text-center mt-4">
               Let our experts handle the complexities while you focus on planning your journey with confidence.

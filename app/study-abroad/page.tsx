@@ -416,7 +416,7 @@ export default function StudyAbroad() {
               <h2 className="text-4xl md:text-5xl font-[family:var(--font-playfair)] font-bold mb-6 text-gray-900 text-center">Shaping Global Futures</h2>
               <div className="h-1 w-16 bg-gold mb-8 mx-auto"></div>
               <p className="text-gray-600 text-lg leading-relaxed text-center">
-                At Rani Multi Services, we help students achieve their dream of studying abroad through trusted international education guidance and admission support. With years of experience in overseas consultancy services, we guide students toward globally recognised universities and career-focused education programs.
+                At Rani Multi Service, we help students achieve their dream of studying abroad through trusted international education guidance and admission support. With years of experience in overseas consultancy services, we guide students toward globally recognised universities and career-focused education programs.
               </p>
             </Reveal>
           </div>

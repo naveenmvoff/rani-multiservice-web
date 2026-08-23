@@ -1,4 +1,4 @@
-// Shared motion configuration for Rani Multi Services
+// Shared motion configuration for Rani Multi Service
 // All animation values respect prefers-reduced-motion via Framer Motion's built-in support
 
 export const EASING = [0.22, 1, 0.36, 1] as const;

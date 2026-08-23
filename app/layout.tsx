@@ -16,7 +16,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Rani Multi Services - Overseas Education & Work Consultancy",
+  title: "Rani Multi Service - Overseas Education & Work Consultancy",
   description: "10+ years of trusted excellence in study abroad and overseas job placements.",
 };
 

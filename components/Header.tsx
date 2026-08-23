@@ -40,7 +40,7 @@ export function Header() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/Rani Logo.png"
-            alt="Rani Multi Services Logo"
+            alt="Rani Multi Service Logo"
             width={64}
             height={64}
             className="object-contain w-16 h-16"

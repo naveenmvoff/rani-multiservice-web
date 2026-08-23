@@ -103,7 +103,7 @@ export default function AboutUs() {
           </motion.div>
           <div className="relative z-10 max-w-4xl mx-auto">
             <Reveal variant="up">
-              <p className="text-gold text-xs font-bold uppercase tracking-[0.3em] mb-4">Rani Multi Services</p>
+              <p className="text-gold text-xs font-bold uppercase tracking-[0.3em] mb-4">Rani Multi Service</p>
               <h1 className="font-[family:var(--font-playfair)] text-2xl md:text-5xl font-bold leading-tight mb-4">
                 Your Trusted Global Recruitment &amp; Visa Consultancy Partner
               </h1>

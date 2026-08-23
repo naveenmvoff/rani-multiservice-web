@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-16 mb-20">
           
           <div className="space-y-6">
-            <h3 className="font-[family:var(--font-playfair)] text-3xl font-bold text-gold">Rani Multi Services</h3>
+            <h3 className="font-[family:var(--font-playfair)] text-3xl font-bold text-gold">Rani Multi Service</h3>
             <p className="text-gray-300 font-sans leading-relaxed text-sm max-w-sm">
               Your trusted partner in overseas education and global career recruitment. Bridging borders, realizing dreams.
             </p>
@@ -49,7 +49,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6 text-[11px] text-gray-400 font-sans uppercase tracking-[0.1em]">
-          <p>&copy; {new Date().getFullYear()} Rani Multi Services. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Rani Multi Service. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="https://www.facebook.com/p/Rani-Multiservices-PVT-Ltd-100095033314594/" className="hover:text-gold transition-colors flex items-center gap-2" aria-label="Facebook"><Facebook size={16}/></Link>
             <Link href="https://www.instagram.com/rani_multi_services/" className="hover:text-gold transition-colors flex items-center gap-2" aria-label="Instagram"><Instagram size={16}/></Link>

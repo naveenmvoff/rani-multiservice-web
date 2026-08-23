@@ -21,7 +21,7 @@ export const WHATSAPP_MESSAGES = {
     "Hi, I would like to get a free consultation for studying abroad.",
   workAbroadConsult:
     "Hi, I am interested in Work Abroad opportunities. Please guide me.",
-  about: "Hi, I would like to know more about Rani Multi Services.",
+  about: "Hi, I would like to know more about Rani Multi Service.",
 } as const;
 
 export function whatsappUrl(
